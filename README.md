@@ -34,7 +34,3 @@ Enter moves in algebraic notation (e.g., 'e2 e4' to move from e2 to e4). Type 'q
 - Input validation and error handling
 - Game state tracking (check, checkmate, stalemate)
 - Turn-based gameplay
-
-## License
-
-This project is open source and available under the MIT License.
